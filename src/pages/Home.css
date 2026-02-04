@@ -1,0 +1,24 @@
+.container {
+  padding: 20px;
+  text-align: center;
+}
+
+.character-card {
+  margin: 10px 0;
+}
+
+.character-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.character-name {
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+.character-details {
+  color: #666;
+  font-size: 0.9em;
+}
