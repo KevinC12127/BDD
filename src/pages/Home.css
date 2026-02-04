@@ -4,21 +4,35 @@
 }
 
 .character-card {
-  margin: 10px 0;
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --inner-padding-end: 16px;
+  margin: 8px 0;
 }
 
 .character-info {
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 4px;
 }
 
 .character-name {
   font-weight: bold;
-  font-size: 1.2em;
+  font-size: 1.1em;
+  color: #000;
 }
 
 .character-details {
   color: #666;
   font-size: 0.9em;
+}
+
+ion-avatar {
+  width: 60px;
+  height: 60px;
+}
+
+ion-avatar img {
+  border-radius: 50%;
+  object-fit: cover;
 }
